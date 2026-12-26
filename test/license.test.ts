@@ -2,10 +2,11 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 
-test('Spec Kitty Repo Licensing Policy: canonical MIT and sole copyright holder', () => {
+test('Licensing: canonical MIT, original Spec Kitty, Inc. notice kept, Open Kitty Community added', () => {
   const expected = `MIT License
 
 Copyright (c) 2026 Spec Kitty, Inc.
+Copyright (c) 2026 Open Kitty Community
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

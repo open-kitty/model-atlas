@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- State the repository's place in Open Kitty: research capital, not adopted, not maintained, no consumer; credit Spec Kitty, Inc. and its authors. Correct the claim that the package was published to npm.
+- Move links from `spec-kitty/model-atlas` to `open-kitty/model-atlas`. Keep the Spec Kitty, Inc. copyright line and add the Open Kitty Community for changes since the move; the licensing test checks both.
 - Add `listingParams` for listing-only query parameters (e.g. Nebius `verbose=true`).
 - Read combined `architecture.modality` strings when modality arrays are absent; map `embedding`/`embeddings` output modalities and models.dev `type: "embedding"` to embeddings support.
 - Report optional enrichment failures as sanitized refresh warnings; keep PDF support unknown without explicit evidence.
