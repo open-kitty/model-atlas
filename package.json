@@ -1,5 +1,5 @@
 {
-  "name": "@spec-kitty/model-atlas",
+  "name": "@open-kitty/model-atlas",
   "version": "0.1.0",
   "description": "Provenance-aware model capability catalog and deterministic router",
   "type": "module",

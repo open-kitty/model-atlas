@@ -1,6 +1,6 @@
 # model-atlas
 
-An open-source model capability catalog and router for Node.js and Electron's headless core. Package name `@spec-kitty/model-atlas` (not published to npm). MIT, © 2026 Spec Kitty, Inc.; changes since the move to Open Kitty © 2026 Open Kitty Community.
+An open-source model capability catalog and router for Node.js and Electron's headless core. Package name `@open-kitty/model-atlas`, formerly `@spec-kitty/model-atlas` (not published to npm). MIT, © 2026 Spec Kitty, Inc.; changes since the move to Open Kitty © 2026 Open Kitty Community.
 
 > **Project status: research capital, preserved in Open Kitty.** Model Atlas is kept for its observed model-capability facts and their provenance: what each gateway actually publishes, which claim came from where and when, and how conflicting evidence is resolved and explained. It is **not adopted** by any Open Kitty project, **not maintained as a product**, and has **no consumer**. It receives no fixes, releases or support. Its selector (`atlas.select()`) is **not adopted** either; it is documented below as it was built.
 >
@@ -18,7 +18,7 @@ pnpm add github:open-kitty/model-atlas#<ref>
 ## Quickstart
 
 ```ts
-import { createAtlas, modelsDev, openRouterCatalog } from '@spec-kitty/model-atlas';
+import { createAtlas, modelsDev, openRouterCatalog } from '@open-kitty/model-atlas';
 
 const atlas = createAtlas({
   providers: [
