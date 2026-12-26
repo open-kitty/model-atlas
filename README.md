@@ -1,10 +1,12 @@
 # model-atlas
 
-An open-source model capability catalog and router for Node.js and Electron's headless core. Package name `@open-kitty/model-atlas`, formerly `@spec-kitty/model-atlas` (not published to npm). MIT, © 2026 Spec Kitty, Inc.; changes since the move to Open Kitty © 2026 Open Kitty Community.
+<img src=".github/assets/readme-banner.png" alt="Two bespectacled cats map constellations and evidence cards in a celestial observatory, with the title Model Atlas and the Open Kitty shield." width="100%">
 
 > **Project status: research capital, preserved in Open Kitty.** Model Atlas is kept for its observed model-capability facts and their provenance: what each gateway actually publishes, which claim came from where and when, and how conflicting evidence is resolved and explained. It is **not adopted** by any Open Kitty project, **not maintained as a product**, and has **no consumer**. It receives no fixes, releases or support. Its selector (`atlas.select()`) is **not adopted** either; it is documented below as it was built.
 >
 > Model Atlas was built for **Spec Kitty, Inc.** by Robert Douglass ([@robertDouglass](https://github.com/robertDouglass)) and Stijn Dejongh ([@stijn-dejongh](https://github.com/stijn-dejongh)); the Git history records who wrote what. The repository moved from `spec-kitty/model-atlas` to [`open-kitty/model-atlas`](https://github.com/open-kitty/model-atlas) in December 2026.
+
+An open-source model capability catalog and router for Node.js and Electron's headless core. Package name `@open-kitty/model-atlas`, formerly `@spec-kitty/model-atlas` (not published to npm). MIT, © 2026 Spec Kitty, Inc.; changes since the move to Open Kitty © 2026 Open Kitty Community.
 
 Model names do not reliably describe gateway capabilities. A gateway can serve a vision-enabled variant of a text model, reject sampling parameters supported elsewhere, or expose different limits. Hardcoded model tables drift. Model Atlas reads each endpoint's listing, fills gaps from public catalogs, optionally tests capabilities with small real requests, and preserves the evidence behind every decision.
 
@@ -214,3 +216,7 @@ COMPATIBLE_API_KEY=... node scripts/smoke.mjs --probe
 Tests use Node's built-in runner, `--experimental-strip-types`, fixture JSON and injected fetch only; no network. TypeScript 5.9 rewrites source `.ts` imports to `.js` in `dist` and emits type declarations. CI checks Node 22 and 24; actions are pinned to SHAs. The licensing test enforces the canonical MIT text, the original **Spec Kitty, Inc.** notice and the added Open Kitty Community notice, and `author: Spec Kitty, Inc.` in `package.json`.
 
 The separate smoke script loads TokenFactory, public OpenRouter and models.dev, prints source counts and the TokenFactory capability table, asserts 12 specified vision values, and optionally probes `glm-5.3` (false) and `kimi-k3` (true). It reads only `COMPATIBLE_API_KEY` from the environment; it never prints it. Live model counts and catalog matches can change independently of this package.
+
+## Banner
+
+The banner at the top of this README (`.github/assets/readme-banner.png`) is Open Kitty artwork by K3::Wayfarer, © the Open Kitty contributors, all rights reserved; it is not covered by the MIT License and is not part of the package. It shows what Model Atlas studied; it does not mean the project is adopted, maintained or supported. The shield in it is the Open Kitty shield, by the Open Kitty contributors, CC BY 4.0; the licence covers the artwork, not the Open Kitty name or mark, and does not permit implying affiliation or endorsement (see [the artwork index](https://github.com/open-kitty/.github/blob/main/assets/README.md)).

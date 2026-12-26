@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Add the Open Kitty README banner (`.github/assets/readme-banner.png`, all rights reserved, outside the package's `files`), with a note that it implies no adoption or maintenance.
 - State the repository's place in Open Kitty: research capital, not adopted, not maintained, no consumer; credit Spec Kitty, Inc. and its authors. Correct the claim that the package was published to npm.
 - Move links from `spec-kitty/model-atlas` to `open-kitty/model-atlas`. Keep the Spec Kitty, Inc. copyright line and add the Open Kitty Community for changes since the move; the licensing test checks both.
 - Rename the package from `@spec-kitty/model-atlas` to `@open-kitty/model-atlas` (it was never published to npm; Git-ref installs and imports use the new name).
